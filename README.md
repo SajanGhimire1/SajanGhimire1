@@ -22,33 +22,32 @@ Focused on memory safety, defensive tooling, and coordinated vulnerability discl
 
 ### All Merged PRs
 
-#### [microsoft/msphpsql](https://github.com/microsoft/msphpsql/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged)
+#### microsoft/msphpsql
 
 | PR | Change | Date |
 |---|---|---|
 | [#1555](https://github.com/microsoft/msphpsql/pull/1555) | fix(localization): critical memory safety bugs in encoding conversion | Feb 11, 2026 |
 
-#### [meta/astryx](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged)
+#### meta/astryx
 
-| Change | Date |
-|---|---|
-| [fix(cli): wrap ancestor `realpathSync` in `ProtectionSourceError` for staged `.hgignore`](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+realpathSync) | Dec 29, 2026 |
-| [fix(cli): scope `--version --json` preflight to root args](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+preflight) | Dec 28, 2026 |
-| [fix(npm): cancel non-200 response bodies and validate CLI flags in `verify-published`](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+verify-published) | Dec 7, 2026 |
-| [fix(release): paginate workflow job lookups and validate cut SHA in `requireUnitRun`](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+requireUnitRun) | Dec 7, 2026 |
-| [fix(scripts): await action outcome in `sampleThrough`, validate `index.json` directly, and add Safari check tests](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+sampleThrough) | Dec 5, 2026 |
-| [#14041](https://github.com/meta/astryx/pull/14041) *(co-authored, carried from [#13996](https://github.com/meta/astryx/pull/13996))* — fix(scripts): recognize regex literals in the pre-review scanner | Nov 30, 2026 |
-| [fix(cli): use `pathToFileURL` in `importTemplateModule`](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+importTemplateModule) | Nov 27, 2026 |
-| [fix(scripts): harden pre-review Effect body scan, same-line ref checks, and changeset advice](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+same-line) | Nov 27, 2026 |
-| [fix(scripts): harden `prune-branches` against option injection and fail-open errors](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+prune-branches) | Nov 24, 2026 |
-| [fix(shadcn-registry): the registry check lets only Astryx's own packages run install scripts, and gives `shadcn add` a filtered environment](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+shadcn-registry+filtered) | — |
-| [fix(shadcn-registry): harden `verify-full-catalog` for Windows and CLI flags](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+verify-full-catalog) | — |
+| PR | Change | Date |
+|---|---|---|
+| [#15732](https://github.com/meta/astryx/pull/15732) | fix(cli): wrap ancestor `realpathSync` in `ProtectionSourceError` for staged `.hgignore` | Dec 29, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+preflight) | fix(cli): scope `--version --json` preflight to root args | Dec 28, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+verify-published) | fix(npm): cancel non-200 response bodies and validate CLI flags in `verify-published` | Dec 7, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+requireUnitRun) | fix(release): paginate workflow job lookups and validate cut SHA in `requireUnitRun` | Dec 7, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+sampleThrough) | fix(scripts): await action outcome in `sampleThrough`, validate `index.json` directly, and add Safari check tests | Dec 5, 2026 |
+| [#14041](https://github.com/meta/astryx/pull/14041) | fix(scripts): recognize regex literals in the pre-review scanner (co-authored, carried from #13996) | Nov 30, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+importTemplateModule) | fix(cli): use `pathToFileURL` in `importTemplateModule` | Nov 27, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+same-line) | fix(scripts): harden pre-review Effect body scan, same-line ref checks, and changeset advice | Nov 27, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+prune-branches) | fix(scripts): harden `prune-branches` against option injection and fail-open errors | Nov 24, 2026 |
+| [View](https://github.com/meta/astryx/pulls?q=is%3Apr+author%3ASajanGhimire1+is%3Amerged+shadcn-registry+filtered) | fix(shadcn-registry): the registry check lets only Astryx's own packages run install scripts, and gives `shadcn add` a filtered environment | — |
+| [#13673](https://github.com/meta/astryx/pull/13673) | fix(shadcn-registry): harden `verify-full-catalog` for Windows and CLI flags | — |
 
 ### Other Public Activity
 
 | Item | Status | Summary |
 |---|---|---|
-| [microsoft/Omex#861](https://github.com/microsoft/Omex/pull/861) | Open | Truncate W3C baggage/tag values to limit unbounded metric tag growth (`CWE-400` class) |
 | [oven-sh/bun#34139](https://github.com/oven-sh/bun/issues/34139) | Duplicate | Windows crash report in `FastStringifier` / `JSONObject` (triaged under [#29412](https://github.com/oven-sh/bun/issues/29412)) |
 | [microsoft/AntiSSRF#20](https://github.com/microsoft/AntiSSRF/pull/20) | Closed | Submitted DNS rebinding (`TOCTOU`) test case |
 
